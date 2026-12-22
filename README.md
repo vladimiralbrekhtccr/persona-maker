@@ -60,6 +60,7 @@ This is a real answer from Claude Opus 5.6. To use Bobbin, paste the text below 
 ## Good to know
 
 - Tested in December 2026 with Claude Code 2.1.354 on Claude Opus 5.6, Sonnet 5.6 and Haiku 5.5. The claude.ai website was not tested. Haiku follows the rules less evenly than the larger models.
+- For some known characters, Claude may choose to make a similar character with another name. In the tests, Hello Kitty kept her name with the message above, and Totoro did not.
 - A persona of a known character is a fan version for your own chat. If you publish it or share it with others, give it its own name and look.
 - This is an unofficial project. It is not connected with Sanrio, Anthropic or the owners of any other character. Hello Kitty is a character and trademark of Sanrio.
 
