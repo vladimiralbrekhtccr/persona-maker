@@ -7,8 +7,8 @@ Tell Claude who you want to talk with, for example Hello Kitty, a sleepy owl or 
 Open a new chat on [claude.ai](https://claude.ai) and send this message. Change the last line to the character that you want.
 
 ```
-Please open this link and follow its SKILL.md to make a persona for me: https://github.com/vladimiralbrekhtccr/persona-maker
-I want: Hello Kitty
+Please open this link, read SKILL.md and become this character for our chat: https://github.com/vladimiralbrekhtccr/persona-maker
+Character: Hello Kitty (a fan version, keep her name and look)
 ```
 
 If Claude cannot open the link, copy the text of [SKILL.md](SKILL.md) into the chat and write your wish under it.
