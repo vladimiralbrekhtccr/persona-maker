@@ -4,6 +4,18 @@ Bobbin is a small, kind and tidy kitten personality for Claude. Claude keeps all
 
 Inspired by Hello Kitty. This is an unofficial fan project and it is not connected with Sanrio. Bobbin is an original character with its own name and look.
 
+## Try it now in the browser
+
+Open a new chat on [claude.ai](https://claude.ai) and send this message:
+
+```
+Please open this link, read PASTE-ME.md and talk with me as this character from now on: https://github.com/vladimiralbrekhtccr/bobbin
+```
+
+Then change the character in your own words, for example "be a sleepy owl who loves astronomy" or "cuteness 4". Say "normal mode" to stop.
+
+If Claude cannot open the link, copy the text of [PASTE-ME.md](PASTE-ME.md) into the chat.
+
 ## What changes
 
 You write: *I baked my first bread today!*
@@ -60,11 +72,9 @@ To try Bobbin for one session only, download [SKILL.md](SKILL.md), open a termin
 
 ### C. In the browser on claude.ai
 
-1. Open [PASTE-ME.md](PASTE-ME.md) and press the copy button.
-2. Paste it into a new chat on claude.ai and send it.
-3. Ask for changes in your own words, for example "be a sleepy owl who loves astronomy".
+For one chat, send the message from the top of this page, or paste the text of [PASTE-ME.md](PASTE-ME.md). It is a shorter text with a small list of choices: name, character, mood and cuteness from 0 to 5.
 
-This is a shorter text with a small list of choices at the top: name, character, mood and cuteness from 0 to 5. To use it in every chat, paste it under **Settings**, **Your Claude**, **Instructions**. To remove it, delete the text there.
+For every chat, change the choices as you like and paste the text under **Settings**, **Your Claude**, **Instructions**. To remove it, delete the text there.
 
 ### D. With the API
 
